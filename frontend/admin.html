@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>E-Commerce Store - Admin Panel</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Add Product Section -->
+        <section class="admin-section">
+
+            <h2>Add Product</h2>
+
+            <form id="productForm">
+
+                <input
+                    type="text"
+                    id="productName"
+                    placeholder="Product Name"
+                    required
+                >
+
+                <textarea
+                    id="productDescription"
+                    placeholder="Product Description"
+                    required
+                ></textarea>
+
+                <input
+                    type="number"
+                    id="productPrice"
+                    placeholder="Product Price"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="productImage"
+                    placeholder="Product Image URL"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="productStock"
+                    placeholder="Available Stock"
+                    required
+                >
+
+                <button type="submit">
+                    Add Product
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Product Management -->
+        <section class="admin-section">
+
+            <h2>Manage Products</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="productTable">
+
+                    <tr>
+                        <td>1</td>
+                        <td>Sample Product</td>
+                        <td>₹999</td>
+                        <td>10</td>
+                        <td>
+                            <button>Edit</button>
+                            <button>Delete</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Order Management -->
+        <section class="admin-section">
+
+            <h2>Manage Orders</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>User ID</th>
+                        <th>Total Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="orderTable">
+
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>₹1999</td>
+                        <td>Pending</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
